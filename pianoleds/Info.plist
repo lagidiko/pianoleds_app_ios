@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+	</array>
+	<key>CFBundleDisplayName</key>
+	<string>PianoLEDs</string>
+	<key>CFBundleName</key>
+	<string>PianoLEDs</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchScreenBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+		<string>bluetooth-le</string>
+	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>PianoLEDs needs Bluetooth to connect to your LED strip and light up piano keys as you play.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>PianoLEDs needs Bluetooth to connect to your LED strip and light up piano keys as you play.</string>
+</dict>
+</plist>
